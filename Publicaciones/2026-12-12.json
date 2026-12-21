@@ -1,0 +1,33 @@
+{
+  "fecha": "2026-12-12",
+  "total_decretos": 3,
+  "decretos": [
+    {
+      "id": "DS-2026-04",
+      "tipo": "Decreto Supremo",
+      "numero": "4",
+      "fecha": "2026-12-12",
+      "organismo": "Ministerio del Interior",
+      "titulo": "REMUEVE MINISTRO DE ESTADO EN LA CARTERA QUE INDICA",
+      "texto_integro": "VISTO:\nLo dispuesto en los artículos 21 N° 6° y N° 7°, y 22 de la Constitución Política de la República y el Decreto Supremo N°3 de 2026, que nombraba ministros de estado en la cartera que indica.\nDECRETO:\nRemuévese, a contar de esta fecha, a don Mario Carrera del cargo de Ministro de Estado en la cartera del Interior.\n\nAnótese, tómese razón, comuníquese y publíquese. \n\nArturo Fer Echenique, Presidente de la República."
+    },
+    {
+      "id": "DS-2026-05",
+      "tipo": "Decreto Supremo",
+      "numero": "5",
+      "fecha": "2026-12-12",
+      "organismo": "Ministerio de Interior",
+      "titulo": "ACEPTA RENUNCIA VOLUNTARIA DE MINISTRO DE ESTADO EN LA CARTERA QUE INDICA",
+      "texto_integro": "VISTO:\nLo dispuesto en los artículos 21 N° 6° y N° 7°, y 22 de la Constitución Política de la República y el Decreto Supremo N°3 de 2026, que nombraba ministros de estado en la cartera que indica.\nDECRETO:\nAcéptase, a contar del 12 de diciembre de 2026, la renuncia voluntaria presentada por el Ministro de Estado que se indica a continuación:\n\nVicente Álvarez; Ministro de Transportes y Telecomunicaciones.\nVicente Álvarez; Ministro de Vivienda y Urbanismo.\n\nAnótese, tómese razón, comuníquese y publíquese. \n\nArturo Fer Echenique, Presidente de la República."
+    },
+    {
+      "id": "DS-2026-06",
+      "tipo": "Decreto Supremo",
+      "numero": "6",
+      "fecha": "2026-12-12",
+      "organismo": "Ministerio de Interior",
+      "titulo": "NOMBRA MINISTRO DE ESTADO EN LA CARTERA QUE INDICA",
+      "texto_integro": "VISTO:\nLo dispuesto en los artículos 21 N° 6° y N° 7°, y 22 de la Constitución Política de la República.\nDECRETO:\nNómbrase, a contar de esta fecha, a don Vicente Álvarez como Ministro de Interior. Quien, por razones impostergables de buen servicio, deberá asumir sus funciones sin esperar la total tramitación del presente decreto.\n\nAnótese, tómese razón, comuníquese y publíquese. \n\nArturo Fer Echenique, Presidente de la República; Vicente Álvarez, Ministro de Interior."
+    }
+  ]
+}
