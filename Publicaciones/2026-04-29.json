@@ -3,12 +3,14 @@
   "total_decretos": 1,
   "decretos": [
     {
-      "id": "D-2026-01-ARAUCANIA",
+      "id": "D-GA-01-2026",
       "tipo": "Decreto",
       "numero": "1",
       "fecha": "2026-04-29",
-      "organismo": "Gobierno de la Araucanía & Gobierno de Chile",
+      "institucion": "Gobernación de la Araucanía",
+      "codigo_institucion": "GA",
       "titulo": "INSTITUTO DE EDUCACIÓN SUPERIOR: PDTE. AGUSTÍN DE EYZAGUIRRE",
+      "google_doc_url": "",
       "texto_integro": "Gobierno de la Araucanía & Gobierno de Chile\n29 de abril de 2026.\nEXPEDIENTE Nº 1.\nOBRA PÚBLICA: INSTITUTO DE EDUCACIÓN SUPERIOR: PDTE. AGUSTÍN DE EYZAGUIRRE\n\nEl Instituto de Educacion Superior Presidente Agustin de Eyzaguirre, será un establecimiento educativo que se encontrará en la Región de la Araucanía, que brindara educación superior a una región que no tiene la oferta de educación superior hasta este momento.\n\nEn el momento de su apertura brindará las siguientes carreras y formaciones:\n\nTecnico en Carpinteria y Herreria\nTecnico en Ciencias de la Computacion\nTécnico en Arquitectura\nProfesorado de Lengua Nacional\n\nEl objetivo es que al pasar del tiempo se amplíe la oferta educativa para brindar mayor oportunidades a los habitantes de la zona.\n\nEl Presupuesto para la obra será de: $647.062.500, en el documento de licitación se incluirá con detalle los gastos por sector.\n\nEl 60% del costo total del presupuesto: $388.237.500, será abonado por el Gobierno Nacional, mientras que el 40% restante: $258.825.000, será abonado por el Gobierno Regional.\nComo corresponde al Decreto Nº4, se convocará a Licitación Pública para encontrar alguna empresa que desee realizar la construcción.\n\nCabe aclarar que se considera presupuesto a los gastos de construcción, no a lo que el Estado podrá pagar por mano de obra y servicios.\n\nAdjuntarse el Documento de Licitación, registrese y comuniquese.\n\nSEBASTIAN GOMEZ\nPRESIDENTE DE LA REPÚBLICA\nTOBIAS LEDESMA\nGOBERNADOR REGIONAL DE LA ARAUCANÍA"
     }
   ]
