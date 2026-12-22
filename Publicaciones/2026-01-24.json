@@ -3,12 +3,14 @@
   "total_decretos": 1,
   "decretos": [
     {
-      "id": "DS-2026-1",
+      "id": "DS-MINSAL-01-2026",
       "tipo": "Decreto Supremo",
       "numero": "1",
       "fecha": "2026-01-24",
-      "organismo": "Ministerio de Interior y Ministerio de Salud",
+      "institucion": "Ministerio de Salud",
+      "codigo_institucion": "MINSAL",
       "titulo": "CREA EL PLAN NACIONAL DE SALUD PRIMARIA COMUNAL",
+      "google_doc_url": "",
       "texto_integro": "VISTOS:\n\nLa Constitución Política de la República; las facultades del Presidente de la República; y la situación de transición institucional que atraviesa el país, sin Congreso Nacional actualmente en funciones.\n\nCONSIDERANDO:\n\nQue la Atención Primaria de Salud es la base del sistema sanitario y el primer contacto del Estado con la ciudadanía.\n\nQue existen desigualdades territoriales que afectan el acceso oportuno y digno a la salud.\n\nQue resulta urgente adoptar medidas inmediatas para fortalecer la salud pública mientras se restablecen plenamente las instituciones democráticas.\n\nDECRETO:\n\nArtículo 1°.\n\nCréase el Plan Nacional de Salud Primaria Comunal, dependiente del Ministerio de Salud.\n\nArtículo 2°. Objetivo.\n\nEl Plan tendrá por finalidad fortalecer la atención primaria, mediante un enfoque preventivo, territorial, comunitario y cercano a las personas.\n\nArtículo 3°. Lineamientos principales.\n\nEl Plan contemplará:\n\nRefuerzo de CESFAM y postas rurales.\n\nEquipos de salud familiar y comunitaria.\n\nFortalecimiento de la salud mental comunal.\n\nAtención domiciliaria y territorial.\n\nDigitalización y telemedicina en atención primaria.\n\nArtículo 4°. Implementación.\n\nEl Ministerio de Salud, en coordinación con municipios y gobiernos regionales, definirá las comunas priorizadas para su ejecución.\n\nArtículo 5°. Financiamiento.\n\nEl Plan se financiará con recursos del presupuesto vigente del Ministerio de Salud.\n\nArtículo 6°. Carácter transitorio.\n\nEste Decreto tendrá carácter transitorio y será sometido a evaluación y eventual ratificación por un Congreso Nacional democráticamente electo.\n\nPOR TANTO,\n\nTÓMESE RAZÓN, COMUNÍQUESE Y PUBLÍQUESE.\n\nPresidente de la República: Arturo Echenique Gonzáles"
     }
   ]
