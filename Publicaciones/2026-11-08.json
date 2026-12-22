@@ -1,0 +1,17 @@
+{
+  "fecha": "2026-11-08",
+  "total_decretos": 1,
+  "decretos": [
+    {
+      "id": "DS-MI-03-2026",
+      "tipo": "Decreto Supremo",
+      "numero": "3",
+      "fecha": "2026-11-08",
+      "institucion": "Ministerio del Interior",
+      "codigo_institucion": "MI",
+      "titulo": "ACEPTA RENUNCIA DE MINISTRO A CARTERA QUE INDICA",
+      "google_doc_url": "",
+      "texto_integro": "He decidido aceptar la renuncia del Ministro de Defensa Nacional, don Arturo Fer Echenique. La cartera quedará vacante hasta encontrar un reemplazo."
+    }
+  ]
+}
