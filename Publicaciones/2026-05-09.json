@@ -1,7 +1,18 @@
 {
   "fecha": "2026-05-09",
-  "total_decretos": 1,
+  "total_decretos": 2,
   "decretos": [
+    {
+      "id": "L-MI-02-2026",
+      "tipo": "Ley",
+      "numero": "02",
+      "fecha": "2026-05-09",
+      "institucion": "Ministerio del Interior",
+      "codigo_institucion": "MI",
+      "titulo": "LEY ORGÁNICA CONSTITUCIONAL DE PARTIDOS POLÍTICOS",
+      "google_doc_url": "https://drive.google.com/file/d/1NVtWYCkMWcm_9NnLrsIDxwOsmhhAR8ur/view?usp=sharing",
+      "texto_integro": "Ingresar al documento de google."
+    },
     {
       "id": "DS-MI-01-2026",
       "tipo": "Decreto Supremo",
