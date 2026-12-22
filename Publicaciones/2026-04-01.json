@@ -1,0 +1,17 @@
+{
+  "fecha": "2026-04-01",
+  "total_decretos": 1,
+  "decretos": [
+    {
+      "id": "L-MI-01-2026",
+      "tipo": "Ley",
+      "numero": "01",
+      "fecha": "2026-04-01",
+      "institucion": "Ministerio del Interior",
+      "codigo_institucion": "MI",
+      "titulo": "LEY ORGÁNICA CONSTITUCIONAL SOBRE VOTACIONES POPULARES Y ESCRUTINIOS",
+      "google_doc_url": "https://docs.google.com/document/d/1bXj0cys_N-4ihdZmG3YPFsS103yDf1n2x-f2jU8H2SA/edit?usp=sharing",
+      "texto_integro": "Revisar documento de Google."
+    }
+  ]
+}
