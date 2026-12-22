@@ -1,0 +1,17 @@
+{
+  "fecha": "2026-11-30",
+  "total_decretos": 1,
+  "decretos": [
+    {
+      "id": "DS-MI-05-2026",
+      "tipo": "Decreto Supremo",
+      "numero": "5",
+      "fecha": "2026-11-30",
+      "institucion": "Ministerio del Interior",
+      "codigo_institucion": "MI",
+      "titulo": "NOMBRA MINISTROS DE ESTADO EN LAS CARTERAS QUE INDICA",
+      "google_doc_url": "",
+      "texto_integro": "Conforme a lo dispuesto en el artículo 32 n° 6 de la Constitución Política de la República y en la resolución n.° 6, de 2019, de la Contraloría General de la República.\n\nNombrase a los siguientes señores como ministros de Estado en las carteras que indica: Mario Carrera, Interior ;Ezalex , Seguridad Pública; Manuel Kaiser Portales, Defensa Nacional; Rowand0402, Relaciones Exteriores; Sebastián Lisperguer P.  , Hacienda; Secretaría General de Gobierno, Vicente Álvarez, Obras Públicas y Vivienda. Quienes, por razones impostergables de buen servicio, deberán asumir sus funciones sin esperar la total tramitación del presente decreto."
+    }
+  ]
+}
