@@ -1,0 +1,17 @@
+{
+  "fecha": "2026-12-25",
+  "total_decretos": 1,
+  "decretos": [
+    {
+      "id": "DS-MDN-10-2026",
+      "tipo": "Decreto Supremo",
+      "numero": "10",
+      "fecha": "2026-12-25",
+      "institucion": "Ministerio de Defensa Nacional",
+      "codigo_institucion": "MDN",
+      "titulo": "REMUEVE MINISTROS EN LA CARTERA QUE SE INDICA",
+      "google_doc_url": "",
+      "texto_integro": "VISTO:\nLo dispuesto en los artículos 20, 21 N° 6° y N° 7°, y 22 de la Constitución Política de la República y el Decreto Supremo N°5 de 2026, que nombraba ministros de estado en la cartera que indica.\n\nDECRETO:\nRemuévese, a contar de esta fecha, a don Manuel Kaiser Portales del cargo de Ministro de Estado en la cartera del Defensa Nacional.\n\nAnótese, tómese razón, comuníquese y publíquese.\n\nVICENTE ÁLVAREZ\nVICEPRESIDENTE DE LA REPÚBLICA\n\nSEBASTIÁN LISPERGUER P\nMINISTRO DEL INTERIOR (S)"
+    }
+  ]
+}
