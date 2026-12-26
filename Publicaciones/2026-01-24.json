@@ -3,8 +3,8 @@
   "total_decretos": 1,
   "decretos": [
     {
-      "id": "DS-MINSAL-01-2026",
-      "tipo": "Decreto Supremo",
+      "id": "D-MINSAL-01-2026",
+      "tipo": "Decreto",
       "numero": "1",
       "fecha": "2026-01-24",
       "institucion": "Ministerio de Salud",
